@@ -1,0 +1,3 @@
+images 2100 classes 21 | every image matches the recorded hash: True
+160 pairs, plain pixel correlation: min 0.956 median 1.0000 | below 0.9: 0 | stored overlap correct: True
+tested units 570 | violations: {'target overlaps wrong image': 0, 'exposed without donor': 0, 'control sees overlap': 0, 'val overlaps train': 0, 'sham has overlap': 0, 'label mismatch': 0, 'box wrong': np.int64(0), 'size differs': 0, 'target in training': 0, 'filler overlaps anything': 0}

@@ -1,0 +1,3 @@
+threshold,basis,pairs,images,pct_images,median_overlap
+0.9,same rule as UCMerced,45,89,0.89,0.17206666666666667
+0.65,threshold chosen after viewing all 144 candidates,128,241,2.41,0.16906666666666667

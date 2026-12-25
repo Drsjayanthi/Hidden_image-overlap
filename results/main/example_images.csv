@@ -1,0 +1,11 @@
+row,label,file,m,pred,wrong,n
+correct,intersection,intersection27.tif,11.591566721598308,,,
+correct,buildings,buildings95.tif,10.776268005371094,,,
+correct,agricultural,agricultural60.tif,11.598866780598959,,,
+correct,denseresidential,denseresidential08.tif,9.245972951253254,,,
+correct,mediumresidential,mediumresidential38.tif,9.543521245320639,,,
+misclassified,intersection,intersection92.tif,-14.386937777201334,overpass,48.0,48.0
+misclassified,buildings,buildings25.tif,-6.247164916992188,denseresidential,38.0,40.0
+misclassified,agricultural,agricultural04.tif,-6.22320302327474,forest,46.0,48.0
+misclassified,denseresidential,denseresidential13.tif,-4.9351043701171875,mediumresidential,43.0,48.0
+misclassified,denseresidential,denseresidential21.tif,-2.273486328125,mediumresidential,30.0,40.0

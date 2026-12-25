@@ -1,0 +1,36 @@
+A. Does exposure change the attribution share (%) of the shared region? exposed minus control
+      model  method             measure  n   mean     lo     hi     dz  dz90_lo  dz90_hi     p  control_share  rho_with_reliance  negligible
+   resnet50      ig              shared 89  0.100 -0.124  0.326  0.093   -0.085    0.268 0.389          8.728              0.186        True
+   resnet50      ig shared minus mirror 89  0.040 -0.347  0.410  0.022   -0.146    0.210 0.840          8.728              0.235        True
+   resnet50 gradcam              shared 89  0.213  0.010  0.427  0.213    0.047    0.383 0.045          5.946             -0.176       False
+   resnet50 gradcam shared minus mirror 89  0.237 -0.050  0.556  0.162   -0.005    0.309 0.132          5.946             -0.106        True
+    vit_b16      ig              shared 89  0.218 -0.148  0.602  0.120   -0.057    0.278 0.265         10.465              0.080        True
+    vit_b16      ig shared minus mirror 89 -0.116 -0.672  0.420 -0.044   -0.215    0.134 0.683         10.465             -0.078        True
+mobilenetv3      ig              shared 89 -0.101 -0.302  0.108 -0.102   -0.303    0.068 0.345         10.428             -0.066        True
+mobilenetv3      ig shared minus mirror 89 -0.393 -0.705 -0.087 -0.263   -0.426   -0.100 0.014         10.428             -0.027       False
+mobilenetv3 gradcam              shared 89  0.137 -0.160  0.425  0.096   -0.072    0.302 0.370          8.783             -0.138        True
+mobilenetv3 gradcam shared minus mirror 89 -0.208 -0.593  0.150 -0.116   -0.268    0.062 0.279          8.783             -0.027        True
+     swin_t      ig              shared 89 -0.045 -0.550  0.449 -0.019   -0.190    0.159 0.861         11.532              0.003        True
+     swin_t      ig shared minus mirror 89 -0.325 -1.331  0.646 -0.068   -0.229    0.115 0.526         11.532             -0.041        True
+
+B. Hashing
+pixel-identical groups: [[101, 102]]
+perceptual hash distance <= 4: finds 1 of 160 pairs; flags 1 pairs in total
+perceptual hash distance <= 8: finds 2 of 160 pairs; flags 3 pairs in total
+perceptual hash distance <= 10: finds 2 of 160 pairs; flags 6 pairs in total
+perceptual hash distance <= 12: finds 3 of 160 pairs; flags 21 pairs in total
+
+C. Random stratified splits, independent draw
+80/20 mean 10.8% range 8.6-13.1 clean splits 0
+60/20/20 mean 8.4% range 6.2-10.7 clean splits 0
+50/50 mean 7.1% range 6.0-8.1 clean splits 0
+20/80 mean 3.0% range 2.3-3.6 clean splits 0
+
+D. Error analysis, recomputed
+resnet50 accuracy 98.2% images 1842 misclassified 12
+vit_b16 accuracy 98.5% images 1842 misclassified 11
+mobilenetv3 accuracy 97.9% images 1842 misclassified 17
+swin_t accuracy 98.3% images 1842 misclassified 18
+by all four: ['agricultural04.tif', 'buildings25.tif', 'denseresidential13.tif', 'denseresidential21.tif', 'intersection92.tif'] | by none of 1842 : 1813
+
+E. runs 240 hours 8.23 train size 1264 1288 mean 1279 | pairs searched 2203950

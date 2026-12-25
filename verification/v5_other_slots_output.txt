@@ -1,0 +1,13 @@
+      model                  data  tests  clusters   mean      p
+   resnet50                   all    570        95 0.2974 0.0019
+   resnet50    weak tests dropped    546        91 0.3161 0.0015
+   resnet50 weak clusters dropped    546        91 0.3161 0.0016
+    vit_b16                   all    570        95 0.3895 0.0009
+    vit_b16    weak tests dropped    546        91 0.4013 0.0006
+    vit_b16 weak clusters dropped    546        91 0.4013 0.0006
+mobilenetv3                   all    570        95 0.7868 0.0127
+mobilenetv3    weak tests dropped    546        91 0.9328 0.0028
+mobilenetv3 weak clusters dropped    546        91 0.9328 0.0025
+     swin_t                   all    570        95 0.3829 0.0000
+     swin_t    weak tests dropped    546        91 0.3870 0.0000
+     swin_t weak clusters dropped    546        91 0.3870 0.0000

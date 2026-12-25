@@ -1,0 +1,25 @@
+
+resnet50: margin 0.297 [0.118, 0.481] (paper [0.111, 0.475]) dz 0.327 sign-flip p 0.00204 (paper 0.00203) | max difference 0.0e+00
+   re-randomised design p 0.0002 | t-test 0.0020 | Wilcoxon 0.0047 | median 0.219 | leave one class out 0.200..0.340, largest p 0.0363 | repeats [0.32, 0.28, 0.3] | positive classes 13/17
+   RQ3 n 89 | mean -0.080 p 0.495 | blur 0.073 p 0.219 | rho ig 0.235 | rho gradcam -0.106
+
+vit_b16: margin 0.389 [0.173, 0.615] (paper [0.176, 0.616]) dz 0.349 sign-flip p 0.00071 (paper 0.00081) | max difference 0.0e+00
+   re-randomised design p 0.0001 | t-test 0.0010 | Wilcoxon 0.0025 | median 0.404 | leave one class out 0.325..0.452, largest p 0.0077 | repeats [0.46, 0.42, 0.29] | positive classes 11/17
+   RQ3 n 89 | mean -0.057 p 0.267 | blur -0.025 p 0.637 | rho ig -0.078
+
+mobilenetv3: margin 0.787 [0.178, 1.386] (paper [0.154, 1.356]) dz 0.260 sign-flip p 0.01259 (paper 0.01264) | max difference 0.0e+00
+   re-randomised design p 0.0075 | t-test 0.0129 | Wilcoxon 0.0062 | median 1.156 | leave one class out 0.578..0.920, largest p 0.0785 | repeats [0.79, 0.95, 0.62] | positive classes 14/17
+   RQ3 n 89 | mean -0.640 p 0.137 | blur -0.169 p 0.530 | rho ig -0.027 | rho gradcam -0.027
+
+swin_t: margin 0.383 [0.241, 0.533] (paper [0.246, 0.542]) dz 0.526 sign-flip p 0.00001 (paper 0.00001) | max difference 0.0e+00
+   re-randomised design p 0.0001 | t-test 0.0000 | Wilcoxon 0.0000 | median 0.292 | leave one class out 0.346..0.430, largest p 0.0000 | repeats [0.26, 0.53, 0.37] | positive classes 13/17
+   RQ3 n 89 | mean 0.057 p 0.054 | blur 0.066 p 0.028 | rho ig -0.041
+
+frozen_resnet50: margin 0.221 [0.176, 0.267] (paper [0.179, 0.268]) dz 0.966 sign-flip p 0.00001 (paper 0.00001) | max difference 0.0e+00
+   re-randomised design p 0.0001 | t-test 0.0000 | Wilcoxon 0.0000 | median 0.156 | leave one class out 0.201..0.240, largest p 0.0000 | repeats [0.21, 0.23, 0.22] | positive classes 17/17
+
+frozen_vit_b16: margin 0.183 [0.143, 0.229] (paper [0.147, 0.235]) dz 0.846 sign-flip p 0.00001 (paper 0.00001) | max difference 0.0e+00
+   re-randomised design p 0.0001 | t-test 0.0000 | Wilcoxon 0.0000 | median 0.127 | leave one class out 0.170..0.195, largest p 0.0000 | repeats [0.19, 0.18, 0.18] | positive classes 16/17
+
+Holm main [0.00204 0.00142] robustness [1.259e-02 2.000e-05]
+LARGEST DIFFERENCE from the published result files: 0.00e+00

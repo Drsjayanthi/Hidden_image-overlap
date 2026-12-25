@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+data/
+logs/
+runs/smoke/
+results/smoke/
+*.docx
+*.tmp.npz

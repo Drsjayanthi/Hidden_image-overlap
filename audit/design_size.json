@@ -1,0 +1,11 @@
+{
+ "same_class_clusters": 99,
+ "same_class_images": 236,
+ "cross_class_pairs": 19,
+ "cross_class_clusters": 19,
+ "mdes_dz_natural_alpha025": 0.314,
+ "mdes_dz_natural_alpha0125": 0.341,
+ "mdes_dz_crossclass_alpha05": 0.68,
+ "mdes_dz_controlled": 0.073,
+ "n_groupB": 1801
+}
