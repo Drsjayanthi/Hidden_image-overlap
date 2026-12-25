@@ -1,0 +1,4 @@
+candidates screened 55 of 143 | clear 34 | largest groups [34, 18, 13, 9]
+rep 0 sizes [418 417 416 433 416] per class 16 - 33 | clear new pairs split: old folds 22 new folds 0
+rep 1 sizes [417 416 416 418 433] per class 16 - 33 | clear new pairs split: old folds 18 new folds 0
+rep 2 sizes [416 417 416 418 433] per class 16 - 33 | clear new pairs split: old folds 18 new folds 0

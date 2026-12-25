@@ -1,0 +1,19 @@
+clear new pairs 34 images not counted before 50 -> pairs 194 images 323 0.1538095238095238
+area median/max 0.03125 0.15380859375 <=5% 30
+resnet50    overlap all               n=  95 mean=+0.2974 p=0.00194
+resnet50    overlap affected dropped  n=  88 mean=+0.2865 p=0.00450
+resnet50    sham    all               n=1652 mean=-0.0001 p=0.99581
+resnet50    sham    affected dropped  n=1596 mean=+0.0008 p=0.97398
+vit_b16     overlap all               n=  95 mean=+0.3895 p=0.00073
+vit_b16     overlap affected dropped  n=  88 mean=+0.4318 p=0.00045
+vit_b16     sham    all               n=1652 mean=-0.0038 p=0.89752
+vit_b16     sham    affected dropped  n=1596 mean=-0.0160 p=0.59880
+mobilenetv3 overlap all               n=  95 mean=+0.7868 p=0.01308
+mobilenetv3 overlap affected dropped  n=  88 mean=+0.6731 p=0.03873
+mobilenetv3 sham    all               n=1652 mean=-0.1000 p=0.12994
+mobilenetv3 sham    affected dropped  n=1596 mean=-0.1118 p=0.09334
+swin_t      overlap all               n=  95 mean=+0.3829 p=0.00001
+swin_t      overlap affected dropped  n=  88 mean=+0.3958 p=0.00001
+swin_t      sham    all               n=1652 mean=-0.0187 p=0.19396
+swin_t      sham    affected dropped  n=1596 mean=-0.0198 p=0.17452
+clusters hit via shared training set 5 | via added slot 2 | tests via added slot 2

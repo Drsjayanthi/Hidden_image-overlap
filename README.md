@@ -7,6 +7,7 @@ UC Merced images were cut from larger aerial photographs, so two images can show
 ## Main results
 
 - **Overlap:** 160 pairs covering at least 273 of 2,100 images (13.0%) share ground. None of 5,000 random 80/20 splits was free of overlap.
+- **Later search:** a stricter search within classes, made after the experiment, found 34 further clear pairs, mostly thin strips. They would raise the totals to 194 pairs and 323 images (15.4%). The experiment and its results use the original 160 pairs.
 - **Effect:** one overlapping training image raises the true-class margin on the same test image, without a clear change in accuracy.
 
 | Network | Change in margin (logits) | 95% interval | Holm-corrected p |
@@ -16,18 +17,26 @@ UC Merced images were cut from larger aerial photographs, so two images can show
 | MobileNetV3-Large (robustness check) | 0.79 | 0.15 to 1.36 | 0.013 |
 | Swin-T (robustness check) | 0.38 | 0.25 to 0.54 | <0.001 |
 
-The size of the effect depends partly on the class. The study does not separate shared pixels from similar scenery as the cause. The overlap pairs were found automatically and screened with an AI assistant; an independent human check is still in progress.
+The size of the effect depends partly on the class. The study does not separate shared pixels from similar scenery as the cause. The effect remains in all four networks when the seven overlap clusters that the later-found candidates could affect are left out (`verification/v8_missed_overlap_effect_output.txt`).
 
-## Use the overlap-free folds
+The overlap pairs were found automatically and screened with an AI assistant. A first check by a human reader gave only weak support, because the reader also accepted many pairs without known overlap. A stricter independent check is still needed.
+
+## Use the corrected folds
+
+**Use `manifests/folds_group_aware_v2.csv`.** The first version, `folds_group_aware.csv`, separates 18 to 22 of the 34 later-found pairs in each repeat. It is kept only because the experiment was run with it.
 
 You do not need to run anything to avoid the problem in your own work:
 
 | File | Content |
 |---|---|
 | `audit/tierA_shared_ground_pairs.csv` | The 160 confirmed pairs, with shift (`dx`, `dy`), correlation (`ncc`) and shared area (`overlap`, 0 to 1) |
-| `manifests/folds_group_aware.csv` | Three repeats of five folds (`fold_rep0` to `fold_rep2`). Related images always share a fold |
-| `manifests/groups.csv` | `clusterA`: confirmed overlap. `groupB`: confirmed or suspected relation, used for the folds |
+| `audit/additional_pairs_later_search.csv` | The 34 further pairs from the later search, with shift, correlation (`r`) and shared area (`area`) |
+| `manifests/folds_group_aware_v2.csv` | **For reuse.** Three repeats of five folds (`fold_rep0` to `fold_rep2`). All known overlaps, including the later ones, share a fold |
+| `manifests/folds_group_aware.csv` | The folds used in the experiment |
+| `manifests/groups.csv` | `clusterA`: confirmed overlap. `groupB`: confirmed or suspected relation, used for the experiment's folds |
 | `manifests/SHA256SUMS.txt` | Checksums, to confirm that your copy of the images is the same |
+
+Small, rotated or rescaled overlaps may still be missed, and the search between classes was not repeated.
 
 ## Folders
 
