@@ -1,4 +1,4 @@
-# The Same Ground Twice: Hidden Image Overlap in UC Merced
+# Investigation of Hidden Image Overlap in the UC Merced Dataset and Its Effect on Model Confidence and Explanations
 
 Code, data lists and results for a study of hidden ground overlap in the UC Merced Land Use dataset, and of its effect on model confidence and explanations.
 
